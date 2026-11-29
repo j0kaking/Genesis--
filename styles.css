@@ -1,0 +1,16 @@
+/*CSS by Eddy Curet */
+/*Color Pallette
+
+coffee brown = #89715e;
+bland beige = #A69B92
+lighter beige = #D9D0C7
+off white = #F2EEEB
+jet black = #0D0D0D
+
+*/
+
+/*GLOBAL (base) Mobile First */
+body{
+    background-color: #89715e;
+    color: black;
+}
